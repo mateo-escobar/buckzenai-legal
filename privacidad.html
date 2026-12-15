@@ -12,7 +12,7 @@
   </head>
   <body>
     <h1>Política de privacidad</h1>
-    <p>Última actualización: 14 de diciembre de 2026 (usuarios invitados; BuckzenAI no crea documentos en tu Drive).</p>
+    <p>Última actualización: 15 de diciembre de 2026 (lectura de Gmail en modo de solo lectura).</p>
 
     <h2>Quién usa BuckzenAI</h2>
     <p>
@@ -32,6 +32,15 @@
       Sheets que registras en la app (tus libros de gastos), mediante el permiso
       <code>https://www.googleapis.com/auth/spreadsheets.readonly</code>. También recibe tu dirección de correo para
       confirmar que la cuenta es la tuya. BuckzenAI nunca escribe, borra ni comparte tus hojas.
+    </p>
+    <p>
+      Si conectas tu Gmail desde <em>Ajustes → Fuentes</em>, BuckzenAI lee <strong>en modo de solo lectura</strong>
+      tus correos mediante el permiso <code>https://www.googleapis.com/auth/gmail.readonly</code>. Solo busca los
+      avisos de tus bancos y pagos (por ejemplo Bancolombia, Nu, Nequi o PSE) de los últimos 12 meses y luego los
+      nuevos. De cada aviso guarda únicamente el movimiento: fecha, valor, comercio o destinatario, banco y tipo.
+      No guarda el texto de tus correos ni sus adjuntos, y nunca lee, guarda ni procesa otros correos. Para no leer
+      dos veces el mismo aviso guarda el identificador interno del correo, sin su contenido. BuckzenAI nunca envía,
+      borra, marca ni modifica tus correos.
     </p>
     <p>
       BuckzenAI <strong>nunca crea documentos ni archivos en tu Google Drive</strong>. Tu información financiera se
@@ -68,8 +77,10 @@
 
     <h2>Cómo revocar el acceso y borrar tus datos</h2>
     <p>
-      Puedes quitar el permiso de BuckzenAI en cualquier momento en
-      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Para borrar todos tus
+      Puedes desconectar tu Gmail en cualquier momento desde <em>Ajustes → Fuentes</em>: BuckzenAI revoca el permiso
+      ante Google y borra la credencial guardada. También puedes quitar el permiso en
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Los movimientos ya
+      importados quedan en tu cuenta hasta que pidas borrarlos. Para borrar todos tus
       datos de BuckzenAI, escribe a <a href="mailto:mateoescobarm@gmail.com">mateoescobarm@gmail.com</a>.
     </p>
 
